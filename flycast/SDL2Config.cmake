@@ -1,0 +1,7 @@
+# TrimUI's own SDL 2.30.8 with the headers of 2.30.0
+set(SDL2_FOUND 1)
+if(NOT TARGET SDL2::SDL2)
+	add_library(SDL2::SDL2 SHARED IMPORTED GLOBAL)
+	set_target_properties(SDL2::SDL2 PROPERTIES IMPORTED_LOCATION "$ENV{TRIM}/usr/trimui/lib/libSDL2-2.0.so.0"
+		IMPORTED_SONAME libSDL2-2.0.so.0 INTERFACE_INCLUDE_DIRECTORIES "$ENV{FCINC}/SDL2")
+endif()

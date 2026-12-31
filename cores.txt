@@ -1,0 +1,16 @@
+gambatte libretro/gambatte-libretro 5ab5012179b54dd2f8c142f324d3e714c98cecac . Makefile.libretro platform=unix
+gpsp libretro/gpsp e887ade1761fbd7622ad0f41e7966741b8e7e8ba . Makefile platform=arm64
+fceumm libretro/libretro-fceumm dac51b8e48afffb0532190972b94e4a5aea7d6f1 . Makefile.libretro platform=unix
+pcsx_rearmed libretro/pcsx_rearmed e18c57469424764a191275868fa292da5899cb42 . Makefile.libretro platform=unix DYNAREC=ari64
+snes9x libretro/snes9x af870e0e46e02c64818d02db221040cc06d4aafc libretro Makefile platform=unix
+nestopia libretro/nestopia f7f5868259ded630f4d6a6cb5837d11425b37864 libretro Makefile platform=unix
+genesis_plus_gx libretro/Genesis-Plus-GX 5d0164bc3f6795c84bc1f0035554743d14604acc . Makefile.libretro platform=unix
+picodrive libretro/picodrive dbdec263599e9aed2a845899ee7e2c32ee74ef0c . Makefile.libretro platform=aarch64
+mgba libretro/mgba 0756cfb071bf1031b60777cfa02efa360a015c32 . cmake 
+fbalpha2012_cps1 libretro/fbalpha2012_cps1 5542c1848ef81e92db311193b01dc349bc29d7cc . makefile.libretro platform=unix
+fbalpha2012_cps2 libretro/fbalpha2012_cps2 e3f3ae46f120228b74d41e2b2862f1fbf1d7eb5b . makefile.libretro platform=unix
+fbalpha2012_cps3 libretro/fbalpha2012_cps3 57f8015c2e0cdebcf42d3add2c314bb7448f9421 svn-current/trunk makefile.libretro platform=unix
+parallel_n64 libretro/parallel-n64 288a7abfff79496763e15c154846d5269e7279a9 . Makefile platform=unix ARCH=aarch64 FORCE_GLES=1 HAVE_PARALLEL=0 HAVE_PARALLEL_RSP=0 GL
+mupen64plus_next libretro/mupen64plus-libretro-nx 8623e490a8773fcb6c10f424cebbdb0ac44e88ea . Makefile platform=arm64_cortex_a53_gles3 ARCH=aarch64 GL
+mame2003_plus libretro/mame2003-plus-libretro 510c63439e68b5331c08b5290752b689534ee7f4 . Makefile platform=unix ARCH=arm64
+fbneo libretro/FBNeo 94455a616aa6e3100cd8cad1da88d169c33bad49 src/burner/libretro Makefile platform=unix

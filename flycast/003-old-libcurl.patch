@@ -1,0 +1,45 @@
+diff --git a/core/oslib/http_client.cpp b/core/oslib/http_client.cpp
+index c7c71e2..b121666 100644
+--- a/core/oslib/http_client.cpp
++++ b/core/oslib/http_client.cpp
+@@ -423,21 +423,19 @@ int post(const std::string& url, const std::vector<PostField>& fields)
+ 	CURL *curl = makeCurlEasy(url);
+ 	curl_easy_setopt(curl, CURLOPT_NOSIGNAL, 1);
+ 
+-	curl_mime *mime = curl_mime_init(curl);
++	// The older form API: TrimUI's libcurl is 7.54 and has no curl_mime_*.
++	curl_httppost *form = nullptr;
++	curl_httppost *last = nullptr;
+ 	for (const auto& field : fields)
+ 	{
+-		curl_mimepart *part = curl_mime_addpart(mime);
+-		curl_mime_name(part, field.name.c_str());
+-		if (field.contentType.empty()) {
+-			curl_mime_data(part, field.value.c_str(), CURL_ZERO_TERMINATED);
+-		}
+-		else {
+-			curl_mime_filedata(part, field.value.c_str());
+-			curl_mime_type(part, field.contentType.c_str());
+-		}
++		if (field.contentType.empty())
++			curl_formadd(&form, &last, CURLFORM_COPYNAME, field.name.c_str(),
++					CURLFORM_COPYCONTENTS, field.value.c_str(), CURLFORM_END);
++		else
++			curl_formadd(&form, &last, CURLFORM_COPYNAME, field.name.c_str(),
++					CURLFORM_FILE, field.value.c_str(), CURLFORM_CONTENTTYPE, field.contentType.c_str(), CURLFORM_END);
+ 	}
+-
+-	curl_easy_setopt(curl, CURLOPT_MIMEPOST, mime);
++	curl_easy_setopt(curl, CURLOPT_HTTPPOST, form);
+ 	curl_easy_setopt(curl, CURLOPT_WRITEFUNCTION, nullCallback);
+ 
+ 	CURLcode res = curl_easy_perform(curl);
+@@ -445,7 +443,7 @@ int post(const std::string& url, const std::vector<PostField>& fields)
+ 	long httpCode = 500;
+ 	if (res == CURLE_OK)
+ 		curl_easy_getinfo(curl, CURLINFO_RESPONSE_CODE, &httpCode);
+-	curl_mime_free(mime);
++	curl_formfree(form);
+ 	curl_easy_cleanup(curl);
+ 
+ 	return (int)httpCode;

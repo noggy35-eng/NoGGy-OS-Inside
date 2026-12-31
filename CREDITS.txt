@@ -1,0 +1,17 @@
+NoGGy OS for the inside of the TrimUI Smart Pro
+
+The system underneath is TrimUI's own firmware 1.1.1.
+RetroArch (GPL-3), the older cores, PPSSPP 1.17.1 (GPL-2 or later) and their settings are the builds from
+CrossMix-OS by cizia64 and contributors (GPL-3): https://github.com/cizia64/CrossMix-OS
+RetroArch: https://github.com/libretro/RetroArch   Cores: https://github.com/libretro
+PPSSPP: https://github.com/hrydgard/ppsspp
+Some cores, such as Snes9x, FinalBurn Neo, FB Alpha, MAME 2003-Plus and Genesis Plus GX, may only be
+shared for free, never sold.
+
+From NoGGy OS 1.5 (https://github.com/noggy35-eng/NoGGy-OS, where the sources and changes are listed), built on Knulli:
+PPSSPP 2 (GPL-2 or later) with speed-ups from muOS (GPL-3), DraStic (free to use, not open source) by Exophase with the screens and
+controls of advanced_drastic by trngaje (https://github.com/trngaje/advanced_drastic), and the libraries they need, such as
+glibc (LGPL-2.1) and libstdc++ (GPL-3 with the runtime exception).
+
+Built by us from the newest sources: Flycast 2.7 (GPL-2, https://github.com/flyinghead/flycast) and the newer cores.
+Which version of each, and how: cores.txt, cores.sh and flycast in https://github.com/noggy35-eng/NoGGy-OS-Inside

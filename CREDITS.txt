@@ -18,3 +18,8 @@ Which version of each, and how: cores.txt, cores.sh and flycast in https://githu
 
 The Scraper app knows games by the lists of https://github.com/libretro/libretro-database (CC BY-SA 4.0), and gets its pictures from
 https://thumbnails.libretro.com. It reads disc files with libchdr (BSD, https://github.com/rtissera/libchdr).
+
+The YouTube app uses yt-dlp and yt-dlp-ejs (Unlicense, https://github.com/yt-dlp, with meriyah and astring, ISC and MIT), Python (PSF licence,
+https://www.python.org, built by https://github.com/astral-sh/python-build-standalone), QuickJS (MIT, Copyright 2017-2026 Fabrice Bellard and
+Charlie Gordon, https://bellard.org/quickjs) and PySDL2 (public domain, https://github.com/py-sdl/py-sdl2). It isn't made by or connected to YouTube.
+The themes and icons are drawn by us, with the font Black Ops One (SIL Open Font License) by James Grieshaber and Eben Sorkin.

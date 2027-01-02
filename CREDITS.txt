@@ -15,3 +15,6 @@ glibc (LGPL-2.1) and libstdc++ (GPL-3 with the runtime exception).
 
 Built by us from the newest sources: Flycast 2.7 (GPL-2, https://github.com/flyinghead/flycast) and the newer cores.
 Which version of each, and how: cores.txt, cores.sh and flycast in https://github.com/noggy35-eng/NoGGy-OS-Inside
+
+The Scraper app knows games by the lists of https://github.com/libretro/libretro-database (CC BY-SA 4.0), and gets its pictures from
+https://thumbnails.libretro.com. It reads disc files with libchdr (BSD, https://github.com/rtissera/libchdr).
